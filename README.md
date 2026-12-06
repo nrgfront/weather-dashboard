@@ -30,18 +30,56 @@ A responsive and interactive weather dashboard built with **React, TypeScript, a
 
 ## Technologies
 
-- React
-- TypeScript
-- Vite
-- Material UI (MUI)
-- React Router
+- React 19
+- TypeScript 6
+- Vite 8
+- Material UI 9
+- React Router 7
 - Axios
-- Recharts
+- Recharts 3
 - i18next
-- react-i18next
-- Emotion
-- Stylis RTL Plugin
-- ESLint
+- ESLint 10
+
+## Dependencies
+
+### Main Dependencies
+
+| Package | Purpose |
+|---|---|
+| `react` & `react-dom` | Building the user interface |
+| `@mui/material` | UI components and Material Design |
+| `@mui/icons-material` | Material UI icons |
+| `@emotion/react` & `@emotion/styled` | Styling engine for MUI |
+| `@emotion/cache` | Managing styling cache |
+| `react-router-dom` | Application routing |
+| `axios` | HTTP requests to external APIs |
+| `recharts` | Interactive weather charts |
+| `i18next` & `react-i18next` | Internationalization |
+| `stylis` & `stylis-plugin-rtl` | RTL layout and styling support |
+| `@meteocons/svg-static` | Weather icons |
+| `@fontsource/roboto` | Roboto font |
+
+### Development Dependencies
+
+| Package | Purpose |
+|---|---|
+| `typescript` | Static type checking |
+| `vite` | Development server and production build |
+| `@vitejs/plugin-react` | React integration with Vite |
+| `eslint` | Code quality and linting |
+| `typescript-eslint` | TypeScript support for ESLint |
+| `eslint-plugin-react-hooks` | React Hooks linting rules |
+| `eslint-plugin-react-refresh` | React Fast Refresh linting |
+| `@types/react` & `@types/react-dom` | React TypeScript definitions |
+| `@types/node` | Node.js TypeScript definitions |
+| `globals` | Global variables for ESLint |
+| `@eslint/js` | ESLint JavaScript configuration |
+
+All dependencies are listed in `package.json` and can be installed with:
+
+```bash
+npm install
+```
 
 ## APIs
 
@@ -123,6 +161,15 @@ To preview the production build locally:
 ```bash
 npm run preview
 ```
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the development server |
+| `npm run build` | Runs TypeScript checks and builds the project for production |
+| `npm run lint` | Runs ESLint to check code quality |
+| `npm run preview` | Previews the production build locally |
 
 ## Project Structure
 
