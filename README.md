@@ -11,7 +11,7 @@ A responsive and interactive weather dashboard built with **React, TypeScript, a
 
 ## Live Demo
 
-[**View Live Demo**](YOUR_DEPLOYED_URL)
+[**View Live Demo**](https://weather-dashboard-vert.vercel.app/)
 
 ## Features
 
@@ -87,7 +87,7 @@ This project uses the following APIs:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/nrgfront/weather-dashboard.git
    ```
 
 2. Navigate to the project directory:
