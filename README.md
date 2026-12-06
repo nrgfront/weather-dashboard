@@ -2,9 +2,12 @@
 
 A responsive and interactive weather dashboard built with **React, TypeScript, and Material UI**. It provides current weather conditions, multi-day forecasts, and historical temperature data through a clean and user-friendly interface.
 
-\<p align="center">   \<img src="screenshots/dashboard-english-light.png" alt="Weather Dashboard – Light Mode" width="100%" /> \</p>
+![Weather Dashboard – Light Mode](./screenshots/dashboard-english-light.png)
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-7-646CFF?logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MUI-Material%20UI-007FFF?logo=mui&logoColor=white](https://img.shields.io/badge/MUI-Material%20UI-007FFF?logo=mui\&logoColor=white)" /> \</p>
+![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
+![Vite 7](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
+![Material UI](https://img.shields.io/badge/MUI-Material%20UI-007FFF?logo=mui&logoColor=white)
 
 ## Live Demo
 
@@ -52,25 +55,25 @@ This project uses the following APIs:
 
 ### Dashboard – Light Mode
 
-\<p align="center">   \<img src="screenshots/dashboard-english-light.png" alt="Dashboard – Light Mode" width="100%" /> \</p>
+![Dashboard – Light Mode](./screenshots/dashboard-english-light.png)
 
 ### Dashboard – Dark Mode
 
-\<p align="center">   \<img src="screenshots/dashboard-english-dark.png" alt="Dashboard – Dark Mode" width="100%" /> \</p>
+![Dashboard – Dark Mode](./screenshots/dashboard-english-dark.png)
 
 ### Persian Interface – RTL
 
-\<p align="center">   \<img src="screenshots/dashboard-persian-light.png" alt="Persian Dashboard – RTL Light Mode" width="100%" /> \</p>
+![Persian Dashboard – Light Mode](./screenshots/dashboard-persian-light.png)
 
-\<p align="center">   \<img src="screenshots/dashboard-persian-dark.png" alt="Persian Dashboard – RTL Dark Mode" width="100%" /> \</p>
+![Persian Dashboard – Dark Mode](./screenshots/dashboard-persian-dark.png)
 
 ### Login Page
 
-\<p align="center">   \<img src="screenshots/login-english-light.png" alt="Login Page" width="100%" /> \</p>
+![Login Page](./screenshots/login-english-light.png)
 
 ### Mobile View
 
-\<p align="center">   \<img src="screenshots/dashboard-mobile.png" alt="Weather Dashboard – Mobile View" width="390" /> \</p>
+![Mobile Dashboard](./screenshots/dashboard-mobile.png)
 
 ## Getting Started
 
